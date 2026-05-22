@@ -1,0 +1,15 @@
+# Temporary files from base64 image decoding
+temp_preview.jpg
+*.tmp
+
+# Claude Code local settings (contains personal MCP server UUIDs)
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
